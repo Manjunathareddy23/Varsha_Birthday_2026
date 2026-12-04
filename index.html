@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday Varsha ❤️ — My Forever Pandhi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked intro">
+
+<!-- 1. GRAND OPENING -->
+<div id="loader">
+  <div class="load-stage">
+    <div class="pig-orb">🐷</div>
+    <p class="load-text">Loading Memories of Pandhi...</p>
+    <div class="bar"><i></i></div>
+    <span class="pct">0%</span>
+  </div>
+  <div class="reveal-stage">
+    <h1 class="big-reveal"><span class="grad">Happy Birthday<br>Varsha</span> <span class="beat">❤️</span></h1>
+    <p>A little universe, made only for you, Pandhi.</p>
+    <button class="btn primary" id="enter">Open Your Surprise ✨</button>
+    <small>🎧 Best with sound on</small>
+  </div>
+</div>
+
+<canvas id="sky"></canvas>
+<canvas id="fx"></canvas>
+<div id="cursor"></div>
+<div id="progress"></div>
+<button id="music" aria-pressed="false"><span class="eq"><b></b><b></b><b></b></span><em>Play music</em></button>
+<nav id="dots"></nav>
+
+<main>
+<!-- 2. HERO -->
+<section id="hero" data-name="Home">
+  <div class="aurora"></div>
+  <div class="hero-inner">
+    <p class="kicker" data-split>To The Most Wonderful Sister In My Life</p>
+    <div class="portrait tilt">
+      <div class="ring"></div>
+      <div class="frame"><img data-photo="13" alt="Varsha in a yellow gown under festive lights"></div>
+      <span class="orbit o1">💖</span><span class="orbit o2">✨</span><span class="orbit o3">🐷</span>
+    </div>
+    <h2 class="pandhi grad">My Pandhi <span class="emo">🐷❤️</span></h2>
+    <div class="actions">
+      <a class="btn primary magnetic" href="#timeline">Start The Journey</a>
+      <a class="btn ghost magnetic" href="#gallery">See Our Memories</a>
+    </div>
+  </div>
+  <div class="scroll-cue"><span></span>scroll</div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div></div></div>
+
+<!-- 3. TIMELINE -->
+<section id="timeline" data-name="Timeline">
+  <header class="head"><span class="eyebrow">Our Story</span><h2 data-split>Memory Timeline</h2></header>
+  <div class="line-wrap"><div class="line"><i></i></div><div id="stories"></div></div>
+</section>
+
+<!-- 4. REASONS -->
+<section id="reasons" data-name="Reasons">
+  <header class="head"><span class="eyebrow">Ten of a million</span><h2 data-split>Reasons Why I Love My Pandhi</h2><p>Hover or tap a card to flip it</p></header>
+  <div id="cards"></div>
+</section>
+
+<!-- 5. FUNNY ZONE -->
+<section id="funny" data-name="Pandhi Zone">
+  <div id="piggies" aria-hidden="true"></div>
+  <header class="head"><span class="eyebrow">Warning: extreme cuteness</span><h2 data-split>Funny Pandhi Zone</h2></header>
+  <div class="cert tilt">
+    <button id="bigpig" aria-label="Tap the pig">🐷</button>
+    <h3>Officially Certified Pandhi Since Birth 🐷</h3>
+    <div class="scores">
+      <div class="score"><label>Pandhi Level</label><strong><span id="plevel">0</span>/1000</strong><div class="meter"><i></i></div></div>
+      <div class="score"><label>Cuteness Level</label><strong class="inf">∞ Infinity</strong><div class="meter"><i></i></div></div>
+      <div class="score"><label>Drama Level</label><strong id="drama">Sometimes 😂</strong><div class="meter wobble"><i style="--w:55%"></i></div></div>
+      <div class="score"><label>Love Level</label><strong>Beyond Calculation ❤️</strong><div class="meter over"><i></i></div></div>
+    </div>
+    <div class="stamp">CERTIFIED<br>PANDHI</div>
+    <button class="btn primary" id="party">Celebrate Pandhi 🎉</button>
+    <p class="hint">Psst… tap the pig.</p>
+  </div>
+</section>
+
+<!-- 6. GALLERY -->
+<section id="gallery" data-name="Gallery">
+  <header class="head"><span class="eyebrow">Every frame, a favourite</span><h2 data-split>Photo Gallery</h2></header>
+  <div id="masonry"></div>
+</section>
+
+<!-- 7. MESSAGE -->
+<section id="message" data-name="Letter">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <header class="head"><span class="eyebrow">Read slowly</span><h2 data-split>Message From My Heart</h2></header>
+  <article class="glass letter">
+    <p class="s script">Dear Varsha,</p>
+    <p><span class="s">No matter how much we grow,</span><span class="s">you will always remain my favorite person.</span></p>
+    <p><span class="s">Thank you for every sacrifice,</span><span class="s">every lesson,</span><span class="s">every smile,</span><span class="s">every fight,</span><span class="s">and every moment we shared.</span></p>
+    <p><span class="s">Life feels easier because you exist.</span></p>
+    <p><span class="s">I may not always say it,</span><span class="s">but I am incredibly lucky to have you as my sister.</span></p>
+    <p class="s hl">Happy Birthday Pandhi ❤️</p>
+    <p class="sign"><span class="s">Love,</span><span class="s script">Your Little Brother</span></p>
+  </article>
+</section>
+
+<!-- 8. MEMORY FILM -->
+<section id="film" data-name="Film">
+  <header class="head"><span class="eyebrow">Now showing</span><h2 data-split>The Pandhi Movie</h2></header>
+  <div class="player">
+    <div class="screen" id="screen">
+      <div class="cap"><span id="filmcap"></span></div>
+      <div class="vignette"></div>
+    </div>
+    <div class="controls"><button id="pp" aria-label="Pause">❚❚</button><div class="track"><i id="filmbar"></i></div><span id="count"></span><button id="full" aria-label="Fullscreen">⛶</button></div>
+  </div>
+</section>
+
+<!-- 9. SURPRISE -->
+<section id="surprise" data-name="Surprise">
+  <header class="head"><span class="eyebrow">One more thing…</span><h2 data-split>A Special Surprise</h2></header>
+  <button id="gift" aria-label="Open the gift box">
+    <span class="rays"></span>
+    <span class="box"><span class="lid"><span class="bow">🎀</span></span><span class="body"></span></span>
+    <em>Tap to open, Pandhi 🎁</em>
+  </button>
+  <div id="secret" aria-live="polite"><h3 class="grad">You are the Best Sister in the Universe <span class="emo">❤️</span></h3><button class="btn ghost" id="again">Wrap it again 🎁</button></div>
+</section>
+
+<!-- 10. FINAL -->
+<section id="final" data-name="Forever">
+  <canvas id="stars"></canvas>
+  <div class="lines">
+    <p class="f1">“Some relationships don't need words.”</p>
+    <h2 class="f2 grad">Happy Birthday Varsha <span class="emo">❤️</span></h2>
+    <h3 class="f3">My Forever Pandhi 🐷❤️</h3>
+    <div class="finalheart">💗</div>
+    <a href="#hero" class="btn ghost" id="replay">Relive the Journey ↺</a>
+  </div>
+</section>
+</main>
+
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="x" aria-label="Close">✕</button><button class="prev" aria-label="Previous">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="next" aria-label="Next">›</button>
+</div>
+
+<script src="lib/three.min.js"></script>
+<script src="lib/gsap.min.js"></script>
+<script src="lib/ScrollTrigger.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
